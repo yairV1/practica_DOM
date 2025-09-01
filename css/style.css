@@ -1,6 +1,7 @@
 body{
     font-family: Arial, sans-serif;
     margin: 20px;
+    scrollbar-width: none;
 }
 
 section{
@@ -18,6 +19,10 @@ h2{
     margin: 10px 0;
     border-radius: 8px;
     background-color: #f5f5f5;
+}
+
+.caja.active{
+    border-radius: 100px;
 }
 
 .caja.destacada{
